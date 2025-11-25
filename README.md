@@ -80,5 +80,3 @@ Specify your license here (e.g., MIT). If you don't have a license yet, add one 
 If you need help or want to collaborate, open an issue or contact the repository owner.
 
 ---
-
-README generated and added to the repository.
